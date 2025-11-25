@@ -1,0 +1,11 @@
+# dependencies và build
+**/node_modules
+/dist
+/build
+
+# Môi trường ảo Python
+backend/.venv/
+
+# Secrets và cấu hình local
+*.env
+.env.*

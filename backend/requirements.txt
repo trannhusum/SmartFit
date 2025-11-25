@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+databases
+alembic==1.11.1   # optional, not required for this simple sample
+typing_extensions
